@@ -17,3 +17,26 @@ https://docs.ntfy.sh/publish/
 ## Documentation
 - Gotify: https://gotify.net/docs/
 - Ntfy: https://docs.ntfy.sh/
+
+---
+
+### Support Me
+
+```bash
+# Bitcoin Cash
+bitcoincash:qqg9wxqa5k8t4h6z07qj6gxnwc5wr89hz57sm8qqrm
+
+# Dash
+Xv6BPknLkEGxXYyYB4vhB4fiJ88jYhZYHr
+
+# Litecoin
+MPBDSjyctYjvgtZUDd8u9XVtYbAJ7z6DNq
+
+# Monero
+8Ac8BtbdGZdg3wSeE4w3Ki5njRiwFBKj2J6fCs4N71WRWXorxZDDt8ogixa9K1RXtb5HGASvAS2C2a5AsrmnbJzh9RTZaGS
+
+# USDT (TRC20)
+TXqrdvdmaswFHnu56osinDbX3SBfb3q4vU
+
+# USDT (BEP20)
+0x794e5ca3fdbeacebf63d9047877d78f0ab645485
