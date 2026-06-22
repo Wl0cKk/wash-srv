@@ -1,0 +1,20 @@
+services:
+  ntfy:
+    image: binwiederhier/ntfy:latest
+    container_name: ntfy
+    restart: unless-stopped
+    ports:
+      - "${NTFY_PORT}:80"
+    command: serve
+    environment:
+      - TZ=${TZ}
+    volumes:
+      - ${NTFY_CACHE}:/var/cache/ntfy
+      - ${NTFY_CONFIG}:/etc/ntfy
+    user: "${NTFY_UID}:${NTFY_GID}"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --tries=1 http://localhost/v1/health -O - | grep -q '\"healthy\":true'"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+    init: true
